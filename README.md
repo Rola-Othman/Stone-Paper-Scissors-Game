@@ -1,19 +1,23 @@
-# Stone Paper Scissors Game
-
+#	Project Title And Description
+## Stone Paper Scissors Game
 A console-based Stone Paper Scissors game developed using C++. The game allows the player to compete against the computer over multiple rounds, with each round's winner determined by the players' choices.
 
 At the end of the game, the results are displayed, including the number of wins for each side and the total draws.
 
 ---
-## Table of Contents
+  ## Game Preview
 
+![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
+---
+## Table of Contents
+- [About the Project](#project-title-and-description) 
+- [Game Preview](#game-preview)
 - [Features](#features)
 - [Technologies Used](#technologies-used)
 - [Concepts Applied](#concepts-applied)
 - [Key Design Practices](#key-design-practices)
 - [How to Play](#how-to-play)
 - [What I Learned](#what-i-learned)
-- [Game Preview](#game-preview)
 ---
 ## Features
 
@@ -50,8 +54,6 @@ At the end of the game, the results are displayed, including the number of wins 
 - Loops (`for`, `do-while`).
 - Arrays.
 - Random number generation.
-- Passing structures by reference and returning structures from functions.
-
 ---
 
 ## Key Design Practices
@@ -85,6 +87,3 @@ At the end of the game, the results are displayed, including the number of wins 
 - Improving code organization and function reusability.
 - Working with random number generation and game logic.
 ---
-  ## Game Preview
-
-![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
