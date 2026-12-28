@@ -1,0 +1,77 @@
+# Stone Paper Scissors Game
+
+A console-based Stone Paper Scissors game developed using C++. The game allows the player to compete against the computer over multiple rounds, with each round's winner determined by the players' choices.
+
+At the end of the game, the results are displayed, including the number of wins for each side and the total draws.
+
+---
+
+## Features
+
+- Play against the computer.
+- Choose the number of rounds (1 to 10).
+- Choose a game move: Stone, Paper, or Scissors.
+- Computer makes a random choice in each round.
+- Display the result of each round.
+- Track player wins, computer wins, and draws.
+- Display the final game results and winner.
+- Reset game statistics when replaying.
+- Change screen colors based on the round and game results.
+- Option to play again after the game ends.
+
+---
+
+## Technologies Used
+
+- **Programming Language:** C++
+- **Development Environment:** Visual Studio
+- **Libraries:**
+  - `iostream` – For input and output operations.
+  - `cstdlib` – For random number generation.
+  - `ctime` – For initializing random number generation using the current time.
+
+---
+
+## Concepts Applied
+
+- Enumerations (`enum`).
+- Structures (`struct`).
+- Functions and function parameters.
+- Conditional statements (`if`, `switch`).
+- Loops (`for`, `do-while`).
+- Arrays.
+- Random number generation.
+- Passing structures by reference and returning structures from functions.
+
+---
+
+## Key Design Practices
+
+- **Separation of Responsibilities:** Organizing functions so that each function handles a specific task.
+- **Modular Design:** Dividing the program into smaller, reusable functions.
+- **Using Structures:** Organizing related game data into structured groups.
+
+---
+
+## How to Play
+
+1. Run the program.
+2. Enter the number of rounds (1–10).
+3. Choose your move in each round:
+   - `1`: Stone
+   - `2`: Paper
+   - `3`: Scissors
+4. The computer randomly selects its move.
+5. The winner of each round is displayed.
+6. After all rounds are completed, the final game results are displayed.
+7. Choose whether to play again or exit the game.
+
+---
+
+## What I Learned
+
+- Applying C++ programming concepts in a complete project.
+- Organizing code using functions and structures.
+- Understanding the importance of separation of responsibilities through code review and refactoring.
+- Improving code organization and function reusability.
+- Working with random number generation and game logic.
