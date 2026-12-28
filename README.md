@@ -10,7 +10,7 @@ At the end of the game, the results are displayed, including the number of wins 
 ![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
 ---
 ## Table of Contents
-- [About the Project](#project-title-and-description) 
+- [Project Title And Description](#project-title-and-description) 
 - [Game Preview](#game-preview)
 - [Features](#features)
 - [Technologies Used](#technologies-used)
