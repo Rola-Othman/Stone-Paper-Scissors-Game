@@ -337,8 +337,6 @@ void startGame() {
  * @brief The main entry point of the program.
  *
  * Initializes the random number generator and starts the game.
- *
- * @return 0 if the program executes successfully.
  */
 int main()
 {
