@@ -3,7 +3,6 @@
 A console-based Stone Paper Scissors game developed using C++. The game allows the player to compete against the computer over multiple rounds, with each round's winner determined by the players' choices.
 
 At the end of the game, the results are displayed, including the number of wins for each side and the total draws.
-
 ---
   ## Game Preview
 
