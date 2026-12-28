@@ -4,10 +4,6 @@ A console-based Stone Paper Scissors game developed using C++. The game allows t
 
 At the end of the game, the results are displayed, including the number of wins for each side and the total draws.
 ---
-  ## Game Preview
-
-![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
----
 ## Table of Contents
 - [Project Title And Description](#project-title-and-description) 
 - [Game Preview](#game-preview)
@@ -19,6 +15,8 @@ At the end of the game, the results are displayed, including the number of wins 
 - [How to Play](#how-to-play)
 - [What I Learned](#what-i-learned)
 ---
+  ## Game Preview
+![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
 ## Features
 
 - Play against the computer.
