@@ -29,7 +29,7 @@ At the end of the game, the results are displayed, including the number of wins 
 - Track player wins, computer wins, and draws.
 - Display the final game results and winner.
 - Reset game statistics when replaying.
-- Change screen colors based on the round and game results.
+- Dynamic Console Colors: Changes the screen color based on the round and game results, such as green for a player win, red for a computer win, and yellow for a draw.
 - Option to play again after the game ends.
 
 ---
