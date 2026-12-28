@@ -55,6 +55,8 @@ At the end of the game, the results are displayed, including the number of wins 
 - Loops (`for`, `do-while`).
 - Arrays.
 - Random number generation.
+- Passing structures by reference.
+- Returning structures from functions.
 ---
 
 ## Key Design Practices
