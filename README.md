@@ -16,6 +16,7 @@ At the end of the game, the results are displayed, including the number of wins 
 - [Technologies Used](#technologies-used)
 - [Concepts Applied](#concepts-applied)
 - [Key Design Practices](#key-design-practices)
+- [Design Decisions](#design-decisions)
 - [How to Play](#how-to-play)
 - [What I Learned](#what-i-learned)
 ---
@@ -62,6 +63,18 @@ At the end of the game, the results are displayed, including the number of wins 
 - **Modular Design:** Dividing the program into smaller, reusable functions.
 - **Using Structures:** Organizing related game data into structured groups.
 
+---
+## Design Decisions
+
+- **Using Enumerations:** Used `enum` to represent game choices and possible winners with meaningful names instead of relying on numeric values throughout the code.
+
+- **Grouping Related Data:** Used structures (`stRoundInfo` and `stGameResult`) to organize round information and overall game statistics into logical groups.
+
+- **Separating Responsibilities:** Divided the game logic into dedicated functions, separating winner determination, round execution, result calculation, and output display.
+
+- **Returning Structured Results:** Used `stGameResult` as the return type of `playRounds()` to collect and return multiple game statistics together.
+
+- **Controlling Game Replay:** Used a `do-while` loop to ensure the game runs at least once and allow the player to replay it.
 ---
 
 ## How to Play
