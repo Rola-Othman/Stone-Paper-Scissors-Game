@@ -75,3 +75,7 @@ At the end of the game, the results are displayed, including the number of wins 
 - Understanding the importance of separation of responsibilities through code review and refactoring.
 - Improving code organization and function reusability.
 - Working with random number generation and game logic.
+---
+  ## Game Preview
+
+![Game Screenshot](images/1.png) ![Game Screenshot](images/2.png)![Game Screenshot](images/3.png)![Game Screenshot](images/4.png)
